@@ -1,0 +1,98 @@
+.converter-container {
+  width: 340px;
+  margin: 60px auto;
+  padding: 20px;
+  background: #fdfdfd;
+  border-radius: 12px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+}
+
+.title {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.converter-box {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+label {
+  font-weight: 600;
+  color: #444;
+}
+
+input, select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 150px;
+  font-size: 0.95rem;
+}
+
+/* Convert Button */
+.convert-btn {
+  background: #43a047;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.convert-btn:hover {
+  background: #388e3c;
+}
+
+/* Swap Button */
+.swap-container {
+  display: flex;
+  justify-content: center;
+}
+
+.swap-btn {
+  background: #e8eef7;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+  width: 100%;
+}
+
+.swap-btn:hover {
+  background: #d0e0ff;
+}
+
+/* Result */
+.result-box {
+  margin-top: 15px;
+  background: #e8f5e9;
+  padding: 10px;
+  border-radius: 6px;
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+@media (max-width: 420px) {
+  .converter-container {
+    width: 90%;
+    padding: 15px;
+  }
+
+  input, select {
+    width: 120px;
+  }
+}

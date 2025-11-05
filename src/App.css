@@ -1,38 +1,66 @@
-.App {
-  text-align: center;
+/* Remove gradient from text, just keep color */
+.welcome-text {
+  text-align: center;          
+  font-size: 2rem;             
+  font-weight: bold;           
+  color: #4f4d51;              
+  font-family: 'Arial', sans-serif; 
+  margin-bottom: 0px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Full width and responsive container */
+.container{
+  width: 100%;
+  min-height: 100vh; /* Full screen minus header height */
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  /* Space below header */
 }
 
-.App-link {
-  color: #61dafb;
+/* Calculator card */
+.calculator{
+  padding: 20px;
+  border-radius: 10px;
+  background-color: white;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Buttons */
+form input{
+  border: none;
+  outline: 0;
+  width: 60px;
+  height: 60px;
+  font-size: 16px;
+  background-color: rgb(197, 197, 243);
+  margin: 2px;
+  border-radius: 10px;
+  color: rgb(54, 35, 35);
+  font-weight: bolder;
+  cursor: pointer;
 }
+
+form input[type="button"]:hover{
+  background-color: rgb(170, 122, 187);
+}
+
+form .display1{
+  display: flex;
+  justify-content: flex-end;
+  margin: 5px 0px 15px 0px;
+}
+
+form .display1 input{
+  text-align: right;
+  flex: 1;
+  font-size: 30px;
+  padding: 5px 10px;
+  background-color: rgb(237, 194, 234);
+}
+
+form input.equal1{
+  width: 125px;
+}
+
+

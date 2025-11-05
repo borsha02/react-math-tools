@@ -1,0 +1,109 @@
+/* Container */
+.sci-calculator {
+  width: 340px;
+  margin: 60px auto;
+  padding: 20px;
+  border-radius: 12px;
+  background: #fdfdfd;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Display area */
+.display input {
+  width: 100%;
+  height: 60px;
+  font-size: 1.6rem;
+  text-align: right;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #d4e0b6;
+  color: #1a1a1a;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.15);
+  margin-bottom: 18px;
+}
+
+/* Button Grid */
+.sci-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* All buttons */
+.sci-buttons button {
+  padding: 14px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #ffffff;
+  color: #111;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+  transition: all 0.2s ease-in-out;
+}
+
+/* Hover effect */
+.sci-buttons button:hover {
+  background: #e0e0e0;
+  transform: translateY(-2px);
+}
+
+/* Top scientific buttons (sin–^) */
+.sci-buttons button:nth-child(-n+8) {
+  background: #e8eef7;
+  font-weight: 600;
+}
+
+/* ON/AC and DEL buttons */
+.sci-buttons button:nth-child(9),
+.sci-buttons button:nth-child(10) {
+  background: #222;
+  color: #fff;
+  font-weight: bold;
+}
+
+/* Operators like + - × ÷ */
+.sci-buttons button:nth-child(16),
+.sci-buttons button:nth-child(20),
+.sci-buttons button:nth-child(24),
+.sci-buttons button:nth-child(28) {
+  background: #333;
+  color: #fff;
+}
+
+/* Equal button */
+.equal {
+  grid-column: span 4;
+  background: #43a047;
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.2rem;
+  border-radius: 10px;
+  padding: 14px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.25);
+  transition: background 0.2s ease-in-out;
+}
+
+/* Equal hover */
+.equal:hover {
+  background: #388e3c;
+}
+
+/* Responsive */
+@media (max-width: 420px) {
+  .sci-calculator {
+    width: 90%;
+    padding: 15px;
+  }
+
+  .display input {
+    font-size: 1.3rem;
+  }
+
+  .sci-buttons button {
+    font-size: 0.9rem;
+    padding: 12px;
+  }
+}
